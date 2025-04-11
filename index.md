@@ -3,6 +3,8 @@ layout: default
 title: Prasanna Krishnan
 ---
 
+<script src="/assets/js/sidebar.js"></script>
+
 <div style="display: flex; align-items: flex-start; gap: 2em; margin-bottom: 2em;">
   <img src="/assets/images/Headshot_PK.jpg" alt="Prasanna Krishnan" style="width: 200px; border-radius: 5px; margin-top: 1em;">
   <div>
@@ -15,12 +17,12 @@ title: Prasanna Krishnan
 
 ---
 
-## Summary  
+## Summary {#summary}
 Seasoned Product Manager with expertise in core platform development, streamlining CRM, Ad Platforms, and Procure-to-Pay systems. Skilled in leading customer-focused product initiatives for B2B platforms, including ad campaign management, sponsored ads optimization, contract lifecycle management, and API solutions. Passionate about enhancing user experience and eliminating friction in everyday products.
 
 ---
 
-## Experience  
+## Experience {#experience}
 
 ### AdMarketplace, New York, NY  
 **Senior Director, Product Management** *Mar 2024 – Mar 2025*  
@@ -63,7 +65,7 @@ optimization, collaborating with senior leadership to align business objectives 
 
 ---
 
-## Education  
+## Education {#education}
 - **MBA**  
   Weatherhead School of Management, Case Western Reserve University, Cleveland, OH  
   *2014*  
@@ -74,7 +76,7 @@ optimization, collaborating with senior leadership to align business objectives 
 
 ---
 
-## Skills  
+## Skills {#skills}
 - **Certifications:** Certified Scrum Product Owner (CSPO)  
 - **Tools:** JIRA, Salesforce, Tableau, Power BI, Google Analytics, Amplitude, Figma, Proto.io, LucidChart, Visio, InVision  
 - **Technical:** Javascript, Python, Databricks, RESTful APIs, NodeJS, Excel Macros (VBA), C#, .NET, MongoDB, Elasticsearch, MS SQL Server, Selenium, Splinter, SAS, SAS Data Integration (ETL) Studio  

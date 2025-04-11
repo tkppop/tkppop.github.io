@@ -7,6 +7,11 @@ url: "https://tkppop.github.io"
 markdown: kramdown
 theme: jekyll-theme-cayman
 
+# Custom CSS and JS
+sass:
+  sass_dir: _sass
+  style: compressed
+
 # Exclude from processing
 exclude:
   - Gemfile
