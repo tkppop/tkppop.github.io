@@ -19,4 +19,11 @@ Thumbs.db
 # Environment specific
 .env
 .env.*
-!.env.example 
+!.env.example
+
+# Jekyll & Bundler
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+Gemfile.lock

@@ -1,16 +1,13 @@
 title: Prasanna Krishnan
-description: Product Manager | Platform Development | CRM | Ad Platforms
+description: Product Leader for Agentic AI Platforms, MCP Interoperability, Ad Platforms, and B2B Systems.
 baseurl: ""
 url: "https://tkppop.github.io"
 
 # Build settings
 markdown: kramdown
-theme: jekyll-theme-cayman
 
-# Custom CSS and JS
-sass:
-  sass_dir: _sass
-  style: compressed
+plugins:
+  - jekyll-seo-tag
 
 # Exclude from processing
 exclude:
@@ -19,4 +16,4 @@ exclude:
   - vendor
   - .bundle
   - .gitignore
-  - README.md 
+  - README.md
